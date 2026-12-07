@@ -1,0 +1,347 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modelos PDF — MercosulDocs</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5a456643f8b78f76===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1E3A5F',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EBF1FF',
+        'on-primary-container': '#133155',
+        'accent': '#2563EB',
+        'on-accent': '#FFFFFF',
+        'accent-container': '#EEF0FF',
+        'on-accent-container': '#003EA8',
+        'background': '#F8FAFC',
+        'on-background': '#0F172A',
+        'surface': '#FFFFFF',
+        'on-surface': '#0F172A',
+        'surface-subtle': '#F1F5F9',
+        'on-surface-muted': '#475569',
+        'on-surface-subtle': '#627188',
+        'border': '#E2E8F0',
+        'border-strong': '#CBD5E1',
+        'success': '#10B981',
+        'on-success': '#002113',
+        'success-container': '#ECFDF5',
+        'on-success-container': '#005236',
+        'warning': '#F59E0B',
+        'on-warning': '#2A1700',
+        'warning-container': '#FFFBEB',
+        'on-warning-container': '#653E00',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-container': '#FEF2F2',
+        'on-danger-container': '#93000B',
+        'neutral-container': '#F1F5F9',
+        'on-neutral-container': '#334155',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-screen flex bg-background">
+    <!-- Fixed Left Sidebar -->
+    <aside class="w-60 shrink-0 bg-surface border-r border-border min-h-screen flex flex-col justify-between p-4">
+      <div class="flex flex-col gap-6">
+        <div class="flex items-center gap-2.5 px-2 pt-1">
+          <div class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">badge</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-primary leading-tight">MercosulDocs</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-subtle">Despachante SP</span>
+          </div>
+        </div>
+
+        <button type="button" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-accent text-on-accent hover:bg-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Novo Processo</span>
+        </button>
+
+        <nav aria-label="Menu principal" class="flex flex-col gap-1">
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-muted hover:bg-surface-subtle hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Painel</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-muted hover:bg-surface-subtle hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">group</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Clientes</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-muted hover:bg-surface-subtle hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">event_available</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Agendamentos PF</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded bg-primary-container text-primary font-medium transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">description</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Modelos PDF</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-muted hover:bg-surface-subtle hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Configurações</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="pt-4 border-t border-border flex items-center gap-2.5 px-2">
+        <span class="w-2 h-2 rounded-full bg-success shrink-0" aria-hidden="true"></span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Extensão SISMIGRA ativa</span>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="bg-surface border-b border-border px-8 py-4 flex items-center justify-between gap-6">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary">Modelos PDF</h1>
+        <div class="flex items-center gap-4">
+          <button type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded bg-accent text-on-accent hover:bg-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Novo template</span>
+          </button>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA9jcYEHQJR4a1aO7uzC1uf9trIUVCEJ_LWQEVywVwuZoo8nDksgbzzkmAUOtupw5S-UYosh2LlYVVHsjYGhygyeREf3ahrZVmPIjdIJDh-J_Hhwjq8c3GhTv5gSgCvo9dyIZJdSPAeI0Df9cI8MFnigYskXIh6HB_z1yQsd4p1MQpj7AJdf05DoYnTBkPOBgfByR03JsJo1UDe3jU9aYBHrKz1q5mLDXM1qdNHqsutt6GzK-aXnsdc6tsfog" alt="Camila Mendes" class="w-9 h-9 rounded-full object-cover border border-border" data-stitch-original-src="523212f317c71949===../../images/avatar_specialist.jpg">
+        </div>
+      </header>
+
+      <main class="flex-1 p-8 pb-24 flex flex-col gap-6 max-w-[1200px] w-full">
+        <!-- Grid of 4 Template Cards -->
+        <section aria-label="Modelos disponíveis" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-stretch">
+          <!-- Card 1 -->
+          <article class="bg-surface border-2 border-accent rounded p-4 flex flex-col justify-between gap-3 h-full">
+            <div class="flex flex-col gap-3">
+              <div class="relative h-28 rounded bg-surface-subtle border border-border overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBe1gG5INEmEBKHjzb9ZLyqmDuvwog4BEeGORqzpYF9BSAnWkON4MwmCbaCP1y_vCh_euMiw5WOJBAOd3A0BOFdes1Xlzv1mo6m-Vi6nJcxbj3OKXnex4DeT_a-fqtXCd3pF5F8BHm7h6CazJz-U7hfF9-rSVN0yspoMhE-jcnl7hCXrFcENMXZH55OCnFEtfw8JKs2P0hO3N6xh830VcZEtI_ijNRE01si9uMvYcyYhAC6r3f7zMoKLHj_" alt="Miniatura Declaração de Endereço" class="w-full h-full object-cover opacity-90" data-stitch-original-src="f2bd3717c4faa4fe===../../images/doc_pf_form_scan.jpg">
+                <span class="absolute top-2 right-2 px-2 py-0.5 rounded bg-primary text-on-primary"><span data-design-text-token="label-sm" class="font-label text-label-sm">v3</span></span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2 py-0.5 rounded-full bg-primary-container text-on-primary-container"><span data-design-text-token="label-sm" class="font-label text-label-sm">Oficial PF</span></span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-subtle">editado há 2 dias</span>
+                </div>
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface mt-1">Declaração de Endereço</h2>
+              </div>
+            </div>
+            <footer class="flex items-center gap-1.5 pt-2 border-t border-border">
+              <button type="button" class="flex-1 py-1.5 rounded bg-accent text-on-accent"><span data-design-text-token="label-sm" class="font-label text-label-sm">Editar</span></button>
+              <button type="button" class="px-2 py-1.5 whitespace-nowrap rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle"><span data-design-text-token="label-sm" class="font-label text-label-sm">Pré-visualizar</span></button>
+              <button type="button" class="px-2 py-1.5 whitespace-nowrap rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle"><span data-design-text-token="label-sm" class="font-label text-label-sm">Duplicar</span></button>
+            </footer>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="bg-surface border border-border rounded p-4 flex flex-col justify-between gap-3 h-full">
+            <div class="flex flex-col gap-3">
+              <div class="relative h-28 rounded bg-surface-subtle border border-border overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBe1gG5INEmEBKHjzb9ZLyqmDuvwog4BEeGORqzpYF9BSAnWkON4MwmCbaCP1y_vCh_euMiw5WOJBAOd3A0BOFdes1Xlzv1mo6m-Vi6nJcxbj3OKXnex4DeT_a-fqtXCd3pF5F8BHm7h6CazJz-U7hfF9-rSVN0yspoMhE-jcnl7hCXrFcENMXZH55OCnFEtfw8JKs2P0hO3N6xh830VcZEtI_ijNRE01si9uMvYcyYhAC6r3f7zMoKLHj_" alt="Miniatura Ausência de Antecedentes" class="w-full h-full object-cover opacity-90" data-stitch-original-src="f2bd3717c4faa4fe===../../images/doc_pf_form_scan.jpg">
+                <span class="absolute top-2 right-2 px-2 py-0.5 rounded bg-primary text-on-primary"><span data-design-text-token="label-sm" class="font-label text-label-sm">v3</span></span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2 py-0.5 rounded-full bg-primary-container text-on-primary-container"><span data-design-text-token="label-sm" class="font-label text-label-sm">Oficial PF</span></span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-subtle">editado há 2 dias</span>
+                </div>
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface mt-1">Ausência de Antecedentes</h2>
+              </div>
+            </div>
+            <footer class="flex items-center gap-1.5 pt-2 border-t border-border">
+              <button type="button" class="flex-1 py-1.5 whitespace-nowrap rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle"><span data-design-text-token="label-sm" class="font-label text-label-sm">Editar</span></button>
+              <button type="button" class="px-2 py-1.5 whitespace-nowrap rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle"><span data-design-text-token="label-sm" class="font-label text-label-sm">Pré-visualizar</span></button>
+              <button type="button" class="px-2 py-1.5 whitespace-nowrap rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle"><span data-design-text-token="label-sm" class="font-label text-label-sm">Duplicar</span></button>
+            </footer>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="bg-surface border border-border rounded p-4 flex flex-col justify-between gap-3 h-full">
+            <div class="flex flex-col gap-3">
+              <div class="relative h-28 rounded bg-surface-subtle border border-border overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBe1gG5INEmEBKHjzb9ZLyqmDuvwog4BEeGORqzpYF9BSAnWkON4MwmCbaCP1y_vCh_euMiw5WOJBAOd3A0BOFdes1Xlzv1mo6m-Vi6nJcxbj3OKXnex4DeT_a-fqtXCd3pF5F8BHm7h6CazJz-U7hfF9-rSVN0yspoMhE-jcnl7hCXrFcENMXZH55OCnFEtfw8JKs2P0hO3N6xh830VcZEtI_ijNRE01si9uMvYcyYhAC6r3f7zMoKLHj_" alt="Miniatura Hipossuficiência" class="w-full h-full object-cover opacity-90" data-stitch-original-src="f2bd3717c4faa4fe===../../images/doc_pf_form_scan.jpg">
+                <span class="absolute top-2 right-2 px-2 py-0.5 rounded bg-primary text-on-primary"><span data-design-text-token="label-sm" class="font-label text-label-sm">v3</span></span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2 py-0.5 rounded-full bg-primary-container text-on-primary-container"><span data-design-text-token="label-sm" class="font-label text-label-sm">Oficial PF</span></span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-subtle">editado há 2 dias</span>
+                </div>
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface mt-1">Hipossuficiência</h2>
+              </div>
+            </div>
+            <footer class="flex items-center gap-1.5 pt-2 border-t border-border">
+              <button type="button" class="flex-1 py-1.5 whitespace-nowrap rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle"><span data-design-text-token="label-sm" class="font-label text-label-sm">Editar</span></button>
+              <button type="button" class="px-2 py-1.5 whitespace-nowrap rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle"><span data-design-text-token="label-sm" class="font-label text-label-sm">Pré-visualizar</span></button>
+              <button type="button" class="px-2 py-1.5 whitespace-nowrap rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle"><span data-design-text-token="label-sm" class="font-label text-label-sm">Duplicar</span></button>
+            </footer>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="bg-surface border border-border rounded p-4 flex flex-col justify-between gap-3 h-full">
+            <div class="flex flex-col gap-3">
+              <div class="relative h-28 rounded bg-surface-subtle border border-border overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBe1gG5INEmEBKHjzb9ZLyqmDuvwog4BEeGORqzpYF9BSAnWkON4MwmCbaCP1y_vCh_euMiw5WOJBAOd3A0BOFdes1Xlzv1mo6m-Vi6nJcxbj3OKXnex4DeT_a-fqtXCd3pF5F8BHm7h6CazJz-U7hfF9-rSVN0yspoMhE-jcnl7hCXrFcENMXZH55OCnFEtfw8JKs2P0hO3N6xh830VcZEtI_ijNRE01si9uMvYcyYhAC6r3f7zMoKLHj_" alt="Miniatura Declaração de Residência" class="w-full h-full object-cover opacity-90" data-stitch-original-src="f2bd3717c4faa4fe===../../images/doc_pf_form_scan.jpg">
+                <span class="absolute top-2 right-2 px-2 py-0.5 rounded bg-primary text-on-primary"><span data-design-text-token="label-sm" class="font-label text-label-sm">v3</span></span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2 py-0.5 rounded-full bg-primary-container text-on-primary-container"><span data-design-text-token="label-sm" class="font-label text-label-sm">Oficial PF</span></span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-subtle">editado há 2 dias</span>
+                </div>
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface mt-1">Declaração de Residência</h2>
+              </div>
+            </div>
+            <footer class="flex items-center gap-1.5 pt-2 border-t border-border">
+              <button type="button" class="flex-1 py-1.5 whitespace-nowrap rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle"><span data-design-text-token="label-sm" class="font-label text-label-sm">Editar</span></button>
+              <button type="button" class="px-2 py-1.5 whitespace-nowrap rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle"><span data-design-text-token="label-sm" class="font-label text-label-sm">Pré-visualizar</span></button>
+              <button type="button" class="px-2 py-1.5 whitespace-nowrap rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle"><span data-design-text-token="label-sm" class="font-label text-label-sm">Duplicar</span></button>
+            </footer>
+          </article>
+        </section>
+
+        <!-- Open WYSIWYG Designer Panel -->
+        <section class="bg-surface border border-border rounded overflow-hidden flex flex-col">
+          <header class="px-6 py-3.5 border-b border-border bg-surface-subtle flex items-center justify-between gap-4">
+            <div class="flex items-center gap-2.5">
+              <span class="material-symbols-outlined text-[20px] text-accent" aria-hidden="true">edit_document</span>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-primary">Editor WYSIWYG — Declaração de Endereço (v3)</h2>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Arraste os campos sobre o formulário oficial</span>
+          </header>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12">
+            <!-- PDF Canvas -->
+            <div class="lg:col-span-8 p-6 bg-surface-subtle/50 flex items-center justify-center border-b lg:border-b-0 lg:border-r border-border">
+              <div class="relative w-full max-w-[460px] h-[420px] bg-surface border border-border-strong rounded overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBe1gG5INEmEBKHjzb9ZLyqmDuvwog4BEeGORqzpYF9BSAnWkON4MwmCbaCP1y_vCh_euMiw5WOJBAOd3A0BOFdes1Xlzv1mo6m-Vi6nJcxbj3OKXnex4DeT_a-fqtXCd3pF5F8BHm7h6CazJz-U7hfF9-rSVN0yspoMhE-jcnl7hCXrFcENMXZH55OCnFEtfw8JKs2P0hO3N6xh830VcZEtI_ijNRE01si9uMvYcyYhAC6r3f7zMoKLHj_" alt="Formulário oficial Polícia Federal" class="w-full h-full object-cover opacity-65" data-stitch-original-src="f2bd3717c4faa4fe===../../images/doc_pf_form_scan.jpg">
+
+                <!-- Draggable Named Field Boxes -->
+                <div class="absolute top-24 left-10 px-3 py-1 rounded border-2 border-accent bg-accent-container text-on-accent-container flex items-center gap-1.5 cursor-move">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">drag_indicator</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">{{nome}}</span>
+                </div>
+
+                <div class="absolute top-36 left-10 px-3 py-1 rounded border-2 border-accent bg-accent-container text-on-accent-container flex items-center gap-1.5 cursor-move">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">drag_indicator</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">{{cpf}}</span>
+                </div>
+
+                <div class="absolute top-48 left-10 right-16 px-3 py-1 rounded border-2 border-primary bg-primary-container text-on-primary-container flex items-center gap-1.5 cursor-move">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">drag_indicator</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">{{endereco}}</span>
+                </div>
+
+                <div class="absolute bottom-14 right-12 px-3 py-1 rounded border-2 border-accent bg-accent-container text-on-accent-container flex items-center gap-1.5 cursor-move">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">drag_indicator</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">{{data}}</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Side List of Mapped Client Fields -->
+            <div class="lg:col-span-4 p-5 flex flex-col justify-between gap-4 bg-surface">
+              <div class="flex flex-col gap-3">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Campos mapeados do cliente</h3>
+                <ul class="flex flex-col gap-2">
+                  <li class="px-3 py-2.5 rounded border border-border bg-background flex items-center justify-between gap-2 cursor-grab">
+                    <span class="flex items-center gap-2">
+                      <span class="material-symbols-outlined text-[18px] text-on-surface-subtle" aria-hidden="true">drag_indicator</span>
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary">nome</span>
+                    </span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-success-container">Mapeado</span>
+                  </li>
+                  <li class="px-3 py-2.5 rounded border border-border bg-background flex items-center justify-between gap-2 cursor-grab">
+                    <span class="flex items-center gap-2">
+                      <span class="material-symbols-outlined text-[18px] text-on-surface-subtle" aria-hidden="true">drag_indicator</span>
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary">cpf</span>
+                    </span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-success-container">Mapeado</span>
+                  </li>
+                  <li class="px-3 py-2.5 rounded border border-border bg-background flex items-center justify-between gap-2 cursor-grab">
+                    <span class="flex items-center gap-2">
+                      <span class="material-symbols-outlined text-[18px] text-on-surface-subtle" aria-hidden="true">drag_indicator</span>
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary">endereco</span>
+                    </span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-success-container">Mapeado</span>
+                  </li>
+                  <li class="px-3 py-2.5 rounded border border-border bg-background flex items-center justify-between gap-2 cursor-grab">
+                    <span class="flex items-center gap-2">
+                      <span class="material-symbols-outlined text-[18px] text-on-surface-subtle" aria-hidden="true">drag_indicator</span>
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary">data</span>
+                    </span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-success-container">Mapeado</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Sticky Save Version Bar -->
+      <footer class="sticky bottom-0 z-20 bg-surface border-t border-border px-8 py-4 flex items-center justify-end gap-3 shadow-sm">
+        <button type="button" class="px-5 py-2.5 rounded bg-accent text-on-accent hover:bg-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Salvar versão</span>
+        </button>
+      </footer>
+    </div>
+  </div>
+
+
+</body></html>

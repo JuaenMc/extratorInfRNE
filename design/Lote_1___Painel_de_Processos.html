@@ -1,0 +1,435 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel de Processos — MercosulDocs</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5a456643f8b78f76===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1E3A5F',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EBF1FF',
+        'on-primary-container': '#133155',
+        'accent': '#2563EB',
+        'on-accent': '#FFFFFF',
+        'accent-container': '#EEF0FF',
+        'on-accent-container': '#003EA8',
+        'background': '#F8FAFC',
+        'on-background': '#0F172A',
+        'surface': '#FFFFFF',
+        'on-surface': '#0F172A',
+        'surface-subtle': '#F1F5F9',
+        'on-surface-muted': '#475569',
+        'on-surface-subtle': '#627188',
+        'border': '#E2E8F0',
+        'border-strong': '#CBD5E1',
+        'success': '#10B981',
+        'on-success': '#002113',
+        'success-container': '#ECFDF5',
+        'on-success-container': '#005236',
+        'warning': '#F59E0B',
+        'on-warning': '#2A1700',
+        'warning-container': '#FFFBEB',
+        'on-warning-container': '#653E00',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-container': '#FEF2F2',
+        'on-danger-container': '#93000B',
+        'neutral-container': '#F1F5F9',
+        'on-neutral-container': '#334155',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-screen flex bg-background">
+    <!-- Fixed Left Sidebar -->
+    <aside class="w-60 shrink-0 bg-surface border-r border-border min-h-screen flex flex-col justify-between p-4">
+      <div class="flex flex-col gap-6">
+        <!-- Brand Logo -->
+        <div class="flex items-center gap-2.5 px-2 pt-1">
+          <div class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">badge</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-primary leading-tight">MercosulDocs</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-subtle">Despachante SP</span>
+          </div>
+        </div>
+
+        <!-- Primary CTA -->
+        <!-- COMPONENT: button-with-icon -->
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-accent text-on-accent hover:bg-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Novo Processo</span>
+        </button>
+
+        <!-- Navigation -->
+        <nav aria-label="Menu principal" class="flex flex-col gap-1">
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded bg-primary-container text-primary font-medium transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Painel</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-muted hover:bg-surface-subtle hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">group</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Clientes</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-muted hover:bg-surface-subtle hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">event_available</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Agendamentos PF</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-muted hover:bg-surface-subtle hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">description</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Modelos PDF</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-muted hover:bg-surface-subtle hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Configurações</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Bottom Specialist Status -->
+      <div class="pt-4 border-t border-border flex items-center gap-2.5 px-2">
+        <span class="w-2 h-2 rounded-full bg-success shrink-0" aria-hidden="true"></span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Extensão SISMIGRA ativa</span>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Top Header -->
+      <header class="bg-surface border-b border-border px-8 py-4 flex items-center justify-between gap-6">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary">Painel de Processos</h1>
+
+        <div class="flex items-center gap-4">
+          <!-- Global Search -->
+          <!-- COMPONENT: input-field-icon -->
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="relative flex items-center w-80">
+            <span class="material-symbols-outlined text-[18px] text-on-surface-subtle absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+            <input type="search" placeholder="Buscar por nome, CI ou protocolo SISMIGRA" class="w-full rounded border border-border bg-background pl-9 pr-3 py-2 text-body-md text-on-surface placeholder:text-on-surface-subtle focus:bg-surface focus:border-accent focus:ring-1 focus:ring-accent focus:outline-none">
+          </label>
+
+          <!-- Specialist Avatar -->
+          <div class="flex items-center gap-2.5 pl-2 border-l border-border">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA9jcYEHQJR4a1aO7uzC1uf9trIUVCEJ_LWQEVywVwuZoo8nDksgbzzkmAUOtupw5S-UYosh2LlYVVHsjYGhygyeREf3ahrZVmPIjdIJDh-J_Hhwjq8c3GhTv5gSgCvo9dyIZJdSPAeI0Df9cI8MFnigYskXIh6HB_z1yQsd4p1MQpj7AJdf05DoYnTBkPOBgfByR03JsJo1UDe3jU9aYBHrKz1q5mLDXM1qdNHqsutt6GzK-aXnsdc6tsfog" alt="Dra. Camila Mendes" class="w-9 h-9 rounded-full object-cover border border-border" data-stitch-original-src="523212f317c71949===../../images/avatar_specialist.jpg">
+            <div class="hidden xl:flex flex-col">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Camila Mendes</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-subtle">Especialista</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-8 flex flex-col gap-6 max-w-[1200px] w-full">
+        <!-- 4 KPI Cards -->
+        <section aria-label="Indicadores do mês" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-stretch">
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="bg-surface border border-border rounded p-5 flex flex-col justify-between gap-2 h-full">
+            <header class="flex items-center justify-between gap-2">
+              <h2 data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">Processos Ativos</h2>
+              <span class="material-symbols-outlined text-[20px] text-accent" aria-hidden="true">folder_open</span>
+            </header>
+            <div class="flex items-baseline gap-2">
+              <span data-design-text-token="display-md" class="font-display text-display-md text-primary tabular-nums">12</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-subtle">em andamento</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="bg-surface border border-border rounded p-5 flex flex-col justify-between gap-2 h-full">
+            <header class="flex items-center justify-between gap-2">
+              <h2 data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">Aguardando Vaga DELEMIG</h2>
+              <span class="material-symbols-outlined text-[20px] text-warning" aria-hidden="true">radar</span>
+            </header>
+            <div class="flex items-baseline gap-2">
+              <span data-design-text-token="display-md" class="font-display text-display-md text-primary tabular-nums">5</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-subtle">no radar PF</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="bg-surface border border-border rounded p-5 flex flex-col justify-between gap-2 h-full">
+            <header class="flex items-center justify-between gap-2">
+              <h2 data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">Agendados esta Semana</h2>
+              <span class="material-symbols-outlined text-[20px] text-success" aria-hidden="true">event_available</span>
+            </header>
+            <div class="flex items-baseline gap-2">
+              <span data-design-text-token="display-md" class="font-display text-display-md text-primary tabular-nums">4</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-subtle">DELEMIG Lapa</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="bg-surface border border-border rounded p-5 flex flex-col justify-between gap-2 h-full">
+            <header class="flex items-center justify-between gap-2">
+              <h2 data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">Concluídos no Mês</h2>
+              <span class="material-symbols-outlined text-[20px] text-on-surface-subtle" aria-hidden="true">task_alt</span>
+            </header>
+            <div class="flex items-baseline gap-2">
+              <span data-design-text-token="display-md" class="font-display text-display-md text-primary tabular-nums">18</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-subtle">protocolados</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- Filter Tabs + Table Section -->
+        <section class="flex flex-col gap-4">
+          <!-- Filter Tabs -->
+          <div role="tablist" aria-label="Filtrar por serviço" class="flex items-center gap-2 border-b border-border pb-px">
+            <button role="tab" aria-selected="true" type="button" class="px-4 py-2.5 border-b-2 border-accent text-accent font-medium transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Todos</span>
+            </button>
+            <button role="tab" aria-selected="false" type="button" class="px-4 py-2.5 border-b-2 border-transparent text-on-surface-muted hover:text-on-surface transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">1ª Via Mercosul</span>
+            </button>
+            <button role="tab" aria-selected="false" type="button" class="px-4 py-2.5 border-b-2 border-transparent text-on-surface-muted hover:text-on-surface transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">2ª Via CRNM</span>
+            </button>
+            <button role="tab" aria-selected="false" type="button" class="px-4 py-2.5 border-b-2 border-transparent text-on-surface-muted hover:text-on-surface transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">CPF</span>
+            </button>
+          </div>
+
+          <!-- Processes Table -->
+          <!-- COMPONENT: table-interactive -->
+          <div data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="bg-surface border border-border rounded overflow-hidden">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-surface-subtle border-b border-border">
+                  <tr>
+                    <th scope="col" class="px-4 py-3 text-on-surface-muted"><span data-design-text-token="label-md" class="font-label text-label-md">Cliente</span></th>
+                    <th scope="col" class="px-4 py-3 text-on-surface-muted"><span data-design-text-token="label-md" class="font-label text-label-md">Serviço</span></th>
+                    <th scope="col" class="px-4 py-3 text-on-surface-muted"><span data-design-text-token="label-md" class="font-label text-label-md">Nº CI / Protocolo</span></th>
+                    <th scope="col" class="px-4 py-3 text-on-surface-muted"><span data-design-text-token="label-md" class="font-label text-label-md">Status</span></th>
+                    <th scope="col" class="px-4 py-3 text-on-surface-muted"><span data-design-text-token="label-md" class="font-label text-label-md">Próxima Ação</span></th>
+                    <th scope="col" class="px-4 py-3 text-on-surface-muted text-right"><span data-design-text-token="label-md" class="font-label text-label-md">Ações</span></th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-border">
+                  <!-- Row 1: Amber flag "Conferir 3 campos" -->
+                  <tr class="hover:bg-background transition-colors duration-state-change">
+                    <td class="px-4 py-3.5">
+                      <div class="flex items-center gap-2">
+                        <span data-design-text-token="body-md" class="font-body text-body-md font-medium text-on-surface">Ronald Choque Albarado</span>
+                        <span data-component-id="badge-nationality" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-1.5 py-0.5 rounded-sm bg-primary-container text-on-primary-container">
+                          <span data-design-text-token="label-sm" class="font-label text-label-sm">BO</span>
+                        </span>
+                      </div>
+                    </td>
+                    <td class="px-4 py-3.5"><span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">1ª Via Mercosul</span></td>
+                    <td class="px-4 py-3.5"><span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-muted tabular-nums">8492013-LP</span></td>
+                    <td class="px-4 py-3.5">
+                      <span data-component-id="badge-info" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full whitespace-nowrap bg-accent-container text-on-accent-container">
+                        <span class="w-1.5 h-1.5 rounded-full bg-accent" aria-hidden="true"></span>
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm">Em análise</span>
+                      </span>
+                    </td>
+                    <td class="px-4 py-3.5">
+                      <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-warning-container text-on-warning-container border border-warning/30">
+                        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">warning</span>
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm">Conferir 3 campos</span>
+                      </span>
+                    </td>
+                    <td class="px-4 py-3.5">
+                      <div class="flex items-center justify-end gap-1.5">
+                        <button type="button" class="px-2 py-1 rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle transition-colors duration-state-change"><span data-design-text-token="label-sm" class="font-label text-label-sm">Ver detalhe</span></button>
+                        <button type="button" class="px-2 py-1 rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle transition-colors duration-state-change"><span data-design-text-token="label-sm" class="font-label text-label-sm">WhatsApp</span></button>
+                        <button type="button" class="px-2 py-1 rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle transition-colors duration-state-change"><span data-design-text-token="label-sm" class="font-label text-label-sm">Baixar PDF</span></button>
+                      </div>
+                    </td>
+                  </tr>
+
+                  <!-- Row 2: Red badge "Foto ilegível — pedir reenvio" -->
+                  <tr class="hover:bg-background transition-colors duration-state-change">
+                    <td class="px-4 py-3.5">
+                      <div class="flex items-center gap-2">
+                        <span data-design-text-token="body-md" class="font-body text-body-md font-medium text-on-surface">Carla Mamani Quispe</span>
+                        <span data-component-id="badge-nationality" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-1.5 py-0.5 rounded-sm bg-primary-container text-on-primary-container">
+                          <span data-design-text-token="label-sm" class="font-label text-label-sm">BO</span>
+                        </span>
+                      </div>
+                    </td>
+                    <td class="px-4 py-3.5"><span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">2ª Via CRNM</span></td>
+                    <td class="px-4 py-3.5"><span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-muted tabular-nums">6710392-CB</span></td>
+                    <td class="px-4 py-3.5">
+                      <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full whitespace-nowrap bg-warning-container text-on-warning-container">
+                        <span class="w-1.5 h-1.5 rounded-full bg-warning" aria-hidden="true"></span>
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm">Aguardando docs</span>
+                      </span>
+                    </td>
+                    <td class="px-4 py-3.5">
+                      <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full whitespace-nowrap bg-danger-container text-on-danger-container">
+                        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">error</span>
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm">Foto ilegível — pedir reenvio</span>
+                      </span>
+                    </td>
+                    <td class="px-4 py-3.5">
+                      <div class="flex items-center justify-end gap-1.5">
+                        <button type="button" class="px-2 py-1 rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle transition-colors duration-state-change"><span data-design-text-token="label-sm" class="font-label text-label-sm">Ver detalhe</span></button>
+                        <button type="button" class="px-2 py-1 rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle transition-colors duration-state-change"><span data-design-text-token="label-sm" class="font-label text-label-sm">WhatsApp</span></button>
+                        <button type="button" class="px-2 py-1 rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle transition-colors duration-state-change"><span data-design-text-token="label-sm" class="font-label text-label-sm">Baixar PDF</span></button>
+                      </div>
+                    </td>
+                  </tr>
+
+                  <!-- Row 3: Agendado -->
+                  <tr class="hover:bg-background transition-colors duration-state-change">
+                    <td class="px-4 py-3.5">
+                      <div class="flex items-center gap-2">
+                        <span data-design-text-token="body-md" class="font-body text-body-md font-medium text-on-surface">Marco Condori Apaza</span>
+                        <span class="inline-flex items-center px-1.5 py-0.5 rounded-sm bg-primary-container text-on-primary-container">
+                          <span data-design-text-token="label-sm" class="font-label text-label-sm">BO</span>
+                        </span>
+                      </div>
+                    </td>
+                    <td class="px-4 py-3.5"><span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">1ª Via Mercosul</span></td>
+                    <td class="px-4 py-3.5"><span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-muted tabular-nums">202612061903355310</span></td>
+                    <td class="px-4 py-3.5">
+                      <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full whitespace-nowrap bg-success-container text-on-success-container">
+                        <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm">Agendado</span>
+                      </span>
+                    </td>
+                    <td class="px-4 py-3.5"><span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted tabular-nums">DELEMIG Lapa · 14/12 10:30</span></td>
+                    <td class="px-4 py-3.5">
+                      <div class="flex items-center justify-end gap-1.5">
+                        <button type="button" class="px-2 py-1 rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle transition-colors duration-state-change"><span data-design-text-token="label-sm" class="font-label text-label-sm">Ver detalhe</span></button>
+                        <button type="button" class="px-2 py-1 rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle transition-colors duration-state-change"><span data-design-text-token="label-sm" class="font-label text-label-sm">WhatsApp</span></button>
+                        <button type="button" class="px-2 py-1 rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle transition-colors duration-state-change"><span data-design-text-token="label-sm" class="font-label text-label-sm">Baixar PDF</span></button>
+                      </div>
+                    </td>
+                  </tr>
+
+                  <!-- Row 4: Concluído -->
+                  <tr class="hover:bg-background transition-colors duration-state-change">
+                    <td class="px-4 py-3.5">
+                      <div class="flex items-center gap-2">
+                        <span data-design-text-token="body-md" class="font-body text-body-md font-medium text-on-surface">Lucía Flores Vargas</span>
+                        <span class="inline-flex items-center px-1.5 py-0.5 rounded-sm bg-primary-container text-on-primary-container">
+                          <span data-design-text-token="label-sm" class="font-label text-label-sm">BO</span>
+                        </span>
+                      </div>
+                    </td>
+                    <td class="px-4 py-3.5"><span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">CPF</span></td>
+                    <td class="px-4 py-3.5"><span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-muted tabular-nums">9182734-SC</span></td>
+                    <td class="px-4 py-3.5">
+                      <span data-component-id="badge-neutral" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-neutral-container text-on-neutral-container">
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm">Concluído</span>
+                      </span>
+                    </td>
+                    <td class="px-4 py-3.5"><span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Comprovante entregue</span></td>
+                    <td class="px-4 py-3.5">
+                      <div class="flex items-center justify-end gap-1.5">
+                        <button type="button" class="px-2 py-1 rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle transition-colors duration-state-change"><span data-design-text-token="label-sm" class="font-label text-label-sm">Ver detalhe</span></button>
+                        <button type="button" class="px-2 py-1 rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle transition-colors duration-state-change"><span data-design-text-token="label-sm" class="font-label text-label-sm">WhatsApp</span></button>
+                        <button type="button" class="px-2 py-1 rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle transition-colors duration-state-change"><span data-design-text-token="label-sm" class="font-label text-label-sm">Baixar PDF</span></button>
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Pagination Footer -->
+            <div class="px-4 py-3 border-t border-border bg-surface flex items-center justify-between gap-4">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted tabular-nums">Mostrando 4 de 12 processos ativos</span>
+              <div class="flex items-center gap-1.5">
+                <button type="button" disabled class="px-3 py-1.5 rounded border border-border bg-surface-subtle text-on-surface-subtle cursor-not-allowed">
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Anterior</span>
+                </button>
+                <button type="button" class="px-3 py-1.5 rounded border border-accent bg-accent text-on-accent">
+                  <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">1</span>
+                </button>
+                <button type="button" class="px-3 py-1.5 rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle">
+                  <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">2</span>
+                </button>
+                <button type="button" class="px-3 py-1.5 rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle">
+                  <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">3</span>
+                </button>
+                <button type="button" class="px-3 py-1.5 rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle">
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Próximo</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Subtle Empty-State Illustration Hint Below the Table -->
+          <div class="border border-dashed border-border rounded bg-surface/60 px-6 py-4 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-4">
+              <svg width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true" class="shrink-0">
+                <rect x="4" y="8" width="36" height="28" rx="4" fill="#EBF1FF" stroke="#CBD5E1" stroke-width="1.5"></rect>
+                <path d="M12 18H32M12 24H24" stroke="#1E3A5F" stroke-width="1.5" stroke-linecap="round"></path>
+                <circle cx="33" cy="31" r="7" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"></circle>
+                <path d="M33 28V34M30 31H36" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"></path>
+              </svg>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Fila limpa para novos atendimentos</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Ao aplicar filtros sem resultados, o painel exibe esta orientação para iniciar um novo processo por QR Code ou WhatsApp.</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+
+</body></html>

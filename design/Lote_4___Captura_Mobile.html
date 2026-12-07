@@ -1,0 +1,231 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Captura Mobile — MercosulDocs</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5a456643f8b78f76===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1E3A5F',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EBF1FF',
+        'on-primary-container': '#133155',
+        'accent': '#2563EB',
+        'on-accent': '#FFFFFF',
+        'accent-container': '#EEF0FF',
+        'on-accent-container': '#003EA8',
+        'background': '#F8FAFC',
+        'on-background': '#0F172A',
+        'surface': '#FFFFFF',
+        'on-surface': '#0F172A',
+        'surface-subtle': '#F1F5F9',
+        'on-surface-muted': '#475569',
+        'on-surface-subtle': '#627188',
+        'border': '#E2E8F0',
+        'border-strong': '#CBD5E1',
+        'success': '#10B981',
+        'on-success': '#002113',
+        'success-container': '#ECFDF5',
+        'on-success-container': '#005236',
+        'warning': '#F59E0B',
+        'on-warning': '#2A1700',
+        'warning-container': '#FFFBEB',
+        'on-warning-container': '#653E00',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-container': '#FEF2F2',
+        'on-danger-container': '#93000B',
+        'neutral-container': '#F1F5F9',
+        'on-neutral-container': '#334155',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="max-w-[390px] mx-auto min-h-screen bg-background flex flex-col justify-between">
+    <!-- Compact Mobile Header -->
+    <div>
+      <header class="bg-surface border-b border-border px-4 py-3 flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <div class="w-7 h-7 rounded bg-primary text-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">badge</span>
+          </div>
+          <span class="px-2.5 py-1 rounded-full bg-primary-container text-on-primary-container">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">Processo #42 · Conectado ao PC</span>
+          </span>
+        </div>
+
+        <!-- Language toggle PT/ES -->
+        <div class="inline-flex rounded border border-border bg-background p-0.5">
+          <button type="button" class="px-2 py-1 rounded-sm bg-primary text-on-primary">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">PT</span>
+          </button>
+          <button type="button" class="px-2 py-1 rounded-sm text-on-surface-muted">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">ES</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="p-4 flex flex-col gap-4 pb-28">
+        <!-- Collapsed Consent Bar (Expandable) -->
+        <details class="bg-success-container border border-success/30 rounded-md px-4 py-3">
+          <summary class="flex items-center justify-between gap-2 cursor-pointer list-none">
+            <span class="flex items-center gap-2 text-on-success-container">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">verified_user</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Autorização LGPD assinada ✓</span>
+            </span>
+            <span class="material-symbols-outlined text-[18px] text-on-success-container" aria-hidden="true">expand_more</span>
+          </summary>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-success-container mt-2 pt-2 border-t border-success/20">
+            Suas fotos são usadas apenas para preencher seu pedido na Polícia Federal e são apagadas automaticamente após 30 dias.
+          </p>
+        </details>
+
+        <!-- Instruction -->
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+          Tire fotos nítidas em local iluminado ou selecione da galeria/WhatsApp.
+        </p>
+
+        <!-- Upload Card 1: Completed -->
+        <article class="bg-surface border border-border rounded-md p-4 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3 min-w-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBBMaJtCQ44RHYR6LblpoqwFlmzSbTerXB1xPHmAvKKEGpQ5Tka4WbS88XsOYSYqXublHm6JS7lr4PuQe1LQDvp9dE-akZawih9VW63NiWWpiCqzA_SKh4TsGbHY4Yv2FBchmJlddKiPuerqPbKzy-sODDjRIyhdBZJYItZvoA_rAglBKMvslIIw1w9-NTJ-FSMq1PmpeYV4u4KfXliEBP2QNQDXFnK32huhWEc4Im_jsNl9aWsdRD3KEZZ8dq4qg" alt="CI da Bolívia — Frente" class="w-16 h-12 rounded object-cover border border-border shrink-0" data-stitch-original-src="b20e5b16c8ce5c5e===../../images/doc_ci_bolivia_front.jpg">
+            <div class="flex flex-col gap-0.5 min-w-0">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">CI da Bolívia — Frente</span>
+              <span class="inline-flex items-center gap-1 text-on-success-container">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Enviada com nitidez</span>
+              </span>
+            </div>
+          </div>
+          <button type="button" class="min-h-[48px] px-3.5 rounded-md border border-border bg-surface text-on-surface hover:bg-surface-subtle shrink-0">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Refazer</span>
+          </button>
+        </article>
+
+        <!-- Upload Card 2: Error State -->
+        <article class="bg-surface border-2 border-danger rounded-md p-4 flex flex-col gap-3">
+          <div class="flex items-start justify-between gap-2">
+            <div class="flex flex-col gap-1">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">CI da Bolívia — Verso</span>
+              <span class="inline-flex items-center gap-1.5 text-on-danger-container">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">error</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Foto com reflexo — tente de novo</span>
+              </span>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-2.5">
+            <button type="button" class="min-h-[48px] px-3 rounded-md bg-primary text-on-primary inline-flex items-center justify-center gap-1.5">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">photo_camera</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Abrir Câmera</span>
+            </button>
+            <button type="button" class="min-h-[48px] px-3 rounded-md border border-border bg-surface text-on-surface inline-flex items-center justify-center gap-1.5">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">photo_library</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Galeria</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Upload Card 3: Ready State -->
+        <article class="bg-surface border border-border rounded-md p-4 flex flex-col gap-3">
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Certidão de Nascimento</span>
+            <span class="px-2 py-0.5 rounded-full bg-primary-container text-on-primary-container">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Obrigatória para 1ª Via</span>
+            </span>
+          </div>
+          <div class="grid grid-cols-2 gap-2.5">
+            <button type="button" class="min-h-[48px] px-3 rounded-md border border-border bg-background text-primary inline-flex items-center justify-center gap-1.5">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">photo_camera</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Abrir Câmera</span>
+            </button>
+            <button type="button" class="min-h-[48px] px-3 rounded-md border border-border bg-surface text-on-surface inline-flex items-center justify-center gap-1.5">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">photo_library</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Galeria</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Thin Upload Progress Bar -->
+        <div class="bg-surface border border-border rounded-md p-3.5 flex flex-col gap-2">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Enviando foto…</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-accent tabular-nums">68%</span>
+          </div>
+          <div class="w-full h-1.5 rounded-full bg-surface-subtle overflow-hidden">
+            <div class="h-full bg-accent rounded-full w-2/3"></div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- Sticky Full-Width Primary CTA -->
+    <footer class="sticky bottom-0 z-20 bg-surface border-t border-border p-4">
+      <button type="button" class="w-full min-h-[48px] px-4 rounded-md bg-primary text-on-primary inline-flex items-center justify-center gap-2">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">auto_awesome</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums">Extrair Dados com IA (2/3 fotos)</span>
+      </button>
+    </footer>
+  </div>
+
+
+</body></html>

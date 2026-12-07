@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1E3A5F;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #EBF1FF;
+  --color-on-primary-container: #133155;
+
+  --color-accent: #2563EB;
+  --color-on-accent: #FFFFFF;
+  --color-accent-container: #EEF0FF;
+  --color-on-accent-container: #003EA8;
+
+  --color-background: #F8FAFC;
+  --color-on-background: #0F172A;
+  --color-surface: #FFFFFF;
+  --color-on-surface: #0F172A;
+  --color-surface-subtle: #F1F5F9;
+  --color-on-surface-muted: #475569;
+  --color-on-surface-subtle: #627188;
+
+  --color-border: #E2E8F0;
+  --color-border-strong: #CBD5E1;
+
+  --color-success: #10B981;
+  --color-on-success: #002113;
+  --color-success-container: #ECFDF5;
+  --color-on-success-container: #005236;
+
+  --color-warning: #F59E0B;
+  --color-on-warning: #2A1700;
+  --color-warning-container: #FFFBEB;
+  --color-on-warning-container: #653E00;
+
+  --color-danger: #DC2626;
+  --color-on-danger: #FFFFFF;
+  --color-danger-container: #FEF2F2;
+  --color-on-danger-container: #93000B;
+
+  --color-neutral-container: #F1F5F9;
+  --color-on-neutral-container: #334155;
+
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-background);
+    color: var(--color-on-background);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  button,
+  a,
+  select,
+  input[type="checkbox"] {
+    transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

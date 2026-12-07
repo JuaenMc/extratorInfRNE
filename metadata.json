@@ -1,0 +1,6 @@
+{
+  "name": "MercosulDocs",
+  "description": "Plataforma de regularização migratória para despachantes em São Paulo com extração por IA, checklists da Polícia Federal, radar de vagas DELEMIG e geração de kits PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

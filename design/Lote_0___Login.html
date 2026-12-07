@@ -1,0 +1,167 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entrar — MercosulDocs</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5a456643f8b78f76===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1E3A5F',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EBF1FF',
+        'on-primary-container': '#133155',
+        'accent': '#2563EB',
+        'on-accent': '#FFFFFF',
+        'accent-container': '#EEF0FF',
+        'on-accent-container': '#003EA8',
+        'background': '#F8FAFC',
+        'on-background': '#0F172A',
+        'surface': '#FFFFFF',
+        'on-surface': '#0F172A',
+        'surface-subtle': '#F1F5F9',
+        'on-surface-muted': '#475569',
+        'on-surface-subtle': '#627188',
+        'border': '#E2E8F0',
+        'border-strong': '#CBD5E1',
+        'success': '#10B981',
+        'on-success': '#002113',
+        'success-container': '#ECFDF5',
+        'on-success-container': '#005236',
+        'warning': '#F59E0B',
+        'on-warning': '#2A1700',
+        'warning-container': '#FFFBEB',
+        'on-warning-container': '#653E00',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-container': '#FEF2F2',
+        'on-danger-container': '#93000B',
+        'neutral-container': '#F1F5F9',
+        'on-neutral-container': '#334155',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-screen grid grid-cols-1 lg:grid-cols-12">
+    <!-- Left Split Brand Panel -->
+    <aside class="lg:col-span-5 bg-primary text-on-primary p-12 flex flex-col justify-between min-h-screen">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded bg-accent text-on-accent flex items-center justify-center">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">badge</span>
+        </div>
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-primary">MercosulDocs</span>
+      </div>
+
+      <div class="flex flex-col gap-4 max-w-md">
+        <h1 data-design-text-token="display-md" class="font-display text-display-md text-on-primary text-balance">
+          Regularização migratória sem retrabalho.
+        </h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-primary-container text-pretty">
+          Extraia dados da CI boliviana por IA, gere declarações oficiais da Polícia Federal e acompanhe vagas na DELEMIG em um só lugar.
+        </p>
+      </div>
+
+      <span data-design-text-token="body-sm" class="font-body text-body-sm text-primary-container">São Paulo · LGPD Compliance</span>
+    </aside>
+
+    <!-- Right Auth Form -->
+    <main class="lg:col-span-7 flex items-center justify-center p-8 bg-background">
+      <section class="w-full max-w-md bg-surface border border-border rounded p-8 flex flex-col gap-6">
+        <header class="flex flex-col gap-1">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary">Entrar no painel</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Acesse sua conta de especialista em São Paulo.</p>
+        </header>
+
+        <form class="flex flex-col gap-4">
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">E-mail</span>
+            <input type="email" placeholder="camila@mercosuldocs.com.br" class="w-full rounded border border-border bg-surface px-3 py-2.5 text-body-md text-on-surface focus:border-accent focus:ring-1 focus:ring-accent focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Senha</span>
+              <a href="#" class="text-accent hover:underline"><span data-design-text-token="label-sm" class="font-label text-label-sm">Esqueci a senha</span></a>
+            </div>
+            <input type="password" value="••••••••••••" class="w-full rounded border border-border bg-surface px-3 py-2.5 text-body-md text-on-surface focus:border-accent focus:ring-1 focus:ring-accent focus:outline-none">
+          </label>
+
+          <button type="submit" class="w-full py-2.5 rounded bg-accent text-on-accent hover:bg-primary transition-colors duration-state-change mt-2">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Entrar</span>
+          </button>
+        </form>
+
+        <div class="relative flex items-center justify-center">
+          <span class="w-full border-t border-border"></span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-subtle bg-surface px-3 absolute">ou</span>
+        </div>
+
+        <button type="button" class="w-full py-2.5 rounded border border-border bg-surface text-on-surface hover:bg-surface-subtle inline-flex items-center justify-center gap-2 transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px] text-accent" aria-hidden="true">link</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Entrar com magic link</span>
+        </button>
+      </section>
+    </main>
+  </div>
+
+
+</body></html>

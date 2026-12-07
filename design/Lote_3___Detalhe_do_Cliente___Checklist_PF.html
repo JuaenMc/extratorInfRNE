@@ -1,0 +1,401 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalhe do Cliente &amp; Checklist PF — MercosulDocs</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5a456643f8b78f76===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1E3A5F',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EBF1FF',
+        'on-primary-container': '#133155',
+        'accent': '#2563EB',
+        'on-accent': '#FFFFFF',
+        'accent-container': '#EEF0FF',
+        'on-accent-container': '#003EA8',
+        'background': '#F8FAFC',
+        'on-background': '#0F172A',
+        'surface': '#FFFFFF',
+        'on-surface': '#0F172A',
+        'surface-subtle': '#F1F5F9',
+        'on-surface-muted': '#475569',
+        'on-surface-subtle': '#627188',
+        'border': '#E2E8F0',
+        'border-strong': '#CBD5E1',
+        'success': '#10B981',
+        'on-success': '#002113',
+        'success-container': '#ECFDF5',
+        'on-success-container': '#005236',
+        'warning': '#F59E0B',
+        'on-warning': '#2A1700',
+        'warning-container': '#FFFBEB',
+        'on-warning-container': '#653E00',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-container': '#FEF2F2',
+        'on-danger-container': '#93000B',
+        'neutral-container': '#F1F5F9',
+        'on-neutral-container': '#334155',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-screen flex bg-background">
+    <!-- Fixed Left Sidebar -->
+    <aside class="w-60 shrink-0 bg-surface border-r border-border min-h-screen flex flex-col justify-between p-4">
+      <div class="flex flex-col gap-6">
+        <div class="flex items-center gap-2.5 px-2 pt-1">
+          <div class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">badge</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-primary leading-tight">MercosulDocs</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-subtle">Despachante SP</span>
+          </div>
+        </div>
+
+        <button type="button" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-accent text-on-accent hover:bg-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Novo Processo</span>
+        </button>
+
+        <nav aria-label="Menu principal" class="flex flex-col gap-1">
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-muted hover:bg-surface-subtle hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Painel</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded bg-primary-container text-primary font-medium transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">group</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Clientes</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-muted hover:bg-surface-subtle hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">event_available</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Agendamentos PF</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-muted hover:bg-surface-subtle hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">description</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Modelos PDF</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-muted hover:bg-surface-subtle hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Configurações</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="pt-4 border-t border-border flex items-center gap-2.5 px-2">
+        <span class="w-2 h-2 rounded-full bg-success shrink-0" aria-hidden="true"></span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Extensão SISMIGRA ativa</span>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Contextual Top Bar -->
+      <header class="bg-surface border-b border-border px-8 py-4 flex items-center justify-between gap-4">
+        <a href="#" class="inline-flex items-center gap-1.5 text-on-surface-muted hover:text-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Voltar ao Painel</span>
+        </a>
+        <div class="flex items-center gap-2.5">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA9jcYEHQJR4a1aO7uzC1uf9trIUVCEJ_LWQEVywVwuZoo8nDksgbzzkmAUOtupw5S-UYosh2LlYVVHsjYGhygyeREf3ahrZVmPIjdIJDh-J_Hhwjq8c3GhTv5gSgCvo9dyIZJdSPAeI0Df9cI8MFnigYskXIh6HB_z1yQsd4p1MQpj7AJdf05DoYnTBkPOBgfByR03JsJo1UDe3jU9aYBHrKz1q5mLDXM1qdNHqsutt6GzK-aXnsdc6tsfog" alt="Camila Mendes" class="w-8 h-8 rounded-full object-cover border border-border" data-stitch-original-src="523212f317c71949===../../images/avatar_specialist.jpg">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Camila Mendes</span>
+        </div>
+      </header>
+
+      <main class="flex-1 p-8 flex flex-col gap-6 max-w-[1200px] w-full">
+        <!-- Header Card -->
+        <section class="bg-surface border border-border rounded p-6 flex flex-wrap items-center justify-between gap-4">
+          <div class="flex flex-col gap-2">
+            <div class="flex flex-wrap items-center gap-3">
+              <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary">Ronald Rosendo Choque Albarado</h1>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">1ª Via Mercosul</span>
+              </span>
+            </div>
+            <div class="flex items-center gap-2 text-on-surface-muted">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Protocolo SISMIGRA:</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">202612061903355310</span>
+              <button type="button" aria-label="Copiar protocolo" class="w-7 h-7 rounded border border-border bg-background text-on-surface-muted hover:text-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">content_copy</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <button type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded bg-surface border border-border text-on-surface hover:bg-surface-subtle transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">picture_as_pdf</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Baixar Kit Declarações (PDF)</span>
+            </button>
+            <button type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded bg-accent text-on-accent hover:bg-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">extension</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Preencher no SISMIGRA (Extensão)</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Layout 65/35 -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <!-- Left 65% (8 cols): Checklist + LGPD + Audit Trail -->
+          <div class="lg:col-span-8 flex flex-col gap-6">
+            <!-- Checklist de Documentos PF -->
+            <section class="bg-surface border border-border rounded p-6 flex flex-col gap-5">
+              <div class="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-border">
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-primary">Checklist de Documentos PF</h2>
+                <label class="inline-flex items-center gap-2.5 cursor-pointer">
+                  <input type="checkbox" checked class="sr-only peer">
+                  <span class="w-10 h-5 rounded-full bg-accent relative transition-colors">
+                    <span class="absolute right-0.5 top-0.5 w-4 h-4 rounded-full bg-surface"></span>
+                  </span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Usar Declaração de Hipossuficiência (Isentar GRUs)</span>
+                </label>
+              </div>
+
+              <!-- Group: Identidade -->
+              <div class="flex flex-col gap-2.5">
+                <h3 data-design-text-token="label-md" class="font-label text-label-md text-on-surface-subtle uppercase tracking-wider">Identidade</h3>
+                <div class="divide-y divide-border border border-border rounded">
+                  <label class="flex items-center justify-between gap-3 px-4 py-3 cursor-pointer hover:bg-background">
+                    <span class="flex items-center gap-3">
+                      <input type="checkbox" checked class="w-4 h-4 rounded-sm border-border-strong text-accent focus:ring-accent">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">CI da Bolívia (Frente e Verso)</span>
+                    </span>
+                    <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container"><span data-design-text-token="label-sm" class="font-label text-label-sm">Pronto</span></span>
+                  </label>
+                  <label class="flex items-center justify-between gap-3 px-4 py-3 cursor-pointer hover:bg-background">
+                    <span class="flex items-center gap-3">
+                      <input type="checkbox" checked class="w-4 h-4 rounded-sm border-border-strong text-accent focus:ring-accent">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Certidão de Nascimento (Consularizada/Apostilada)</span>
+                    </span>
+                    <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container"><span data-design-text-token="label-sm" class="font-label text-label-sm">Pronto</span></span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Group: Antecedentes -->
+              <div class="flex flex-col gap-2.5">
+                <h3 data-design-text-token="label-md" class="font-label text-label-md text-on-surface-subtle uppercase tracking-wider">Antecedentes</h3>
+                <div class="divide-y divide-border border border-border rounded">
+                  <label class="flex items-center justify-between gap-3 px-4 py-3 cursor-pointer hover:bg-background">
+                    <span class="flex items-center gap-3">
+                      <input type="checkbox" checked class="w-4 h-4 rounded-sm border-border-strong text-accent focus:ring-accent">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Certidão TRF3 (Justiça Federal SP)</span>
+                    </span>
+                    <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container"><span data-design-text-token="label-sm" class="font-label text-label-sm">Pronto</span></span>
+                  </label>
+                  <label class="flex items-center justify-between gap-3 px-4 py-3 cursor-pointer hover:bg-background">
+                    <span class="flex items-center gap-3">
+                      <input type="checkbox" class="w-4 h-4 rounded-sm border-border-strong text-accent focus:ring-accent">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Certidão TJSP (Estadual Criminal)</span>
+                    </span>
+                    <span class="px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container"><span data-design-text-token="label-sm" class="font-label text-label-sm">Pendente</span></span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Group: Endereço -->
+              <div class="flex flex-col gap-2.5">
+                <h3 data-design-text-token="label-md" class="font-label text-label-md text-on-surface-subtle uppercase tracking-wider">Endereço</h3>
+                <div class="border border-border rounded">
+                  <label class="flex items-center justify-between gap-3 px-4 py-3 cursor-pointer hover:bg-background">
+                    <span class="flex items-center gap-3">
+                      <input type="checkbox" checked class="w-4 h-4 rounded-sm border-border-strong text-accent focus:ring-accent">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Declaração de Endereço Residencial (PDF gerado)</span>
+                    </span>
+                    <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container"><span data-design-text-token="label-sm" class="font-label text-label-sm">Pronto</span></span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Group: Taxas-Isenção -->
+              <div class="flex flex-col gap-2.5">
+                <h3 data-design-text-token="label-md" class="font-label text-label-md text-on-surface-subtle uppercase tracking-wider">Taxas-Isenção</h3>
+                <div class="divide-y divide-border border border-border rounded">
+                  <label class="flex items-center justify-between gap-3 px-4 py-3 cursor-pointer hover:bg-background">
+                    <span class="flex items-center gap-3">
+                      <input type="checkbox" checked class="w-4 h-4 rounded-sm border-border-strong text-accent focus:ring-accent">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Declaração de Hipossuficiência Econômica</span>
+                    </span>
+                    <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container"><span data-design-text-token="label-sm" class="font-label text-label-sm">Pronto</span></span>
+                  </label>
+                  <label class="flex items-center justify-between gap-3 px-4 py-3 bg-surface">
+                    <span class="flex items-center gap-3">
+                      <input type="checkbox" disabled class="w-4 h-4 rounded-sm border-border bg-surface-subtle">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted line-through">Guia GRU Taxa Emissão CRNM (R$ 204,77)</span>
+                    </span>
+                    <span class="px-2.5 py-0.5 rounded-full bg-neutral-container text-on-neutral-container"><span data-design-text-token="label-sm" class="font-label text-label-sm">Não Aplicável</span></span>
+                  </label>
+                </div>
+              </div>
+            </section>
+
+            <!-- LGPD Card -->
+            <section class="bg-surface border border-border rounded p-5 flex flex-col gap-3">
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <div class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">verified_user</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Fotos originais expiram em 12 dias</span>
+                  <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Termo assinado ✓</span>
+                  </span>
+                </div>
+                <button type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-danger-container text-on-danger-container border border-danger/20 hover:bg-danger hover:text-on-danger transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">delete</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Apagar agora</span>
+                </button>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-surface-subtle overflow-hidden">
+                <div class="h-full bg-accent rounded-full w-3/5"></div>
+              </div>
+            </section>
+
+            <!-- Mini Audit Trail -->
+            <section class="bg-surface border border-border rounded p-5 flex flex-col gap-3">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">Histórico do Processo</h3>
+              <ul class="flex flex-col gap-2.5">
+                <li class="flex items-center justify-between gap-4 text-body-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Kit de declarações gerado em PDF (v3)</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-subtle tabular-nums">06/12/2026 19:12</span>
+                </li>
+                <li class="flex items-center justify-between gap-4 text-body-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Campos revisados por Camila Mendes (3 conferências)</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-subtle tabular-nums">06/12/2026 19:05</span>
+                </li>
+                <li class="flex items-center justify-between gap-4 text-body-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Fotos da CI recebidas via Captura Mobile (#42)</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-subtle tabular-nums">06/12/2026 18:54</span>
+                </li>
+              </ul>
+            </section>
+          </div>
+
+          <!-- Right 35% (4 cols): Agendamento + Certidões + WhatsApp -->
+          <div class="lg:col-span-4 flex flex-col gap-5">
+            <!-- Resumo do Agendamento -->
+            <section class="bg-surface border border-border rounded p-5 flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-primary">Resumo do Agendamento</h2>
+                <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">Agendado</span>
+                </span>
+              </div>
+              <div class="flex flex-col gap-1.5 pt-2 border-t border-border">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Unidade</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">DELEMIG Lapa</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Data e hora</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">14/12/2026 · 10:30</span>
+                </div>
+              </div>
+            </section>
+
+            <!-- Certidões & Links Rápidos -->
+            <section class="bg-surface border border-border rounded p-5 flex flex-col gap-3">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-primary">Certidões &amp; Links Rápidos</h2>
+              <div class="grid grid-cols-2 gap-3">
+                <button type="button" class="p-3 rounded border border-border bg-background hover:bg-surface-subtle flex flex-col items-start gap-1 text-left transition-colors duration-state-change">
+                  <span class="flex items-center gap-1.5 text-primary">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">Emitir TRF3</span>
+                    <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+                  </span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-subtle">abre site oficial</span>
+                </button>
+                <button type="button" class="p-3 rounded border border-border bg-background hover:bg-surface-subtle flex flex-col items-start gap-1 text-left transition-colors duration-state-change">
+                  <span class="flex items-center gap-1.5 text-primary">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">Emitir TJSP</span>
+                    <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+                  </span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-subtle">abre site oficial</span>
+                </button>
+              </div>
+            </section>
+
+            <!-- Canal WhatsApp -->
+            <section data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface border border-border rounded p-5 flex flex-col gap-4">
+              <header class="flex flex-col gap-1">
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-[20px] text-success" aria-hidden="true">chat</span>
+                  <h2 data-design-text-token="title-md" class="font-title text-title-md text-primary">Canal WhatsApp</h2>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Última mensagem: Checklist enviado ✓✓ lido</p>
+              </header>
+              <footer class="flex flex-wrap items-center gap-2 pt-3 border-t border-border">
+                <button type="button" class="flex-1 px-3 py-2 rounded bg-surface border border-border text-on-surface hover:bg-surface-subtle transition-colors duration-state-change">
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Reenviar checklist</span>
+                </button>
+                <button type="button" class="flex-1 px-3 py-2 rounded bg-accent text-on-accent hover:bg-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Avisar vaga</span>
+                </button>
+              </footer>
+            </section>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+
+</body></html>
